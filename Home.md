@@ -15,6 +15,8 @@ argparser
 Open up the folder that shelfMaker is in and run
 `python shelfMaker -h` for instructions. It's a CLI interface.
 
+It spits out two dxf files that are all you need to laser cut a shelf!
+
 ## Useful Tips
 
 Make a gauge bar yourself so you can ensure tight fits on your plywood pieces for easy assembly, when gluing or not gluing if the fit is good enough for your needs. If you laser cut the gauge with the one you'll use for the plywood you'll get reproducible fits! A 1/64" between sizes is all you need to make sure one will fit nice and solid.
