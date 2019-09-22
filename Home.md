@@ -17,4 +17,4 @@ Open up the folder that shelfMaker is in and run
 
 ## Useful Tips
 
-Make a gauge bar yourself so you can ensure tight fits on your plywood pieces for easy assembly, when gluing or not gluing if the fit is good enough for your needs.
+Make a gauge bar yourself so you can ensure tight fits on your plywood pieces for easy assembly, when gluing or not gluing if the fit is good enough for your needs. If you laser cut the gauge with the one you'll use for the plywood you'll get reproducible fits!
