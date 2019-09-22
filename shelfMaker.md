@@ -5,7 +5,9 @@ This program is designed to take in 5 parameters that describe your shelf, or di
 ## Dependencies
 
 python 2.7
+
 [dxfwrite 1.2.1](https://pypi.org/project/dxfwrite/) -- use `sudo pip install dxfwrite`
+
 argparser
 
 ## Usage
